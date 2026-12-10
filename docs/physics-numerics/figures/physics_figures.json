@@ -1,0 +1,68 @@
+{
+  "script": "make_physics_figures.py",
+  "iontenp_version": "1.0.0",
+  "git_commit": "e74c614826366972cec92ce68caf906c676d4c69",
+  "atomic_data": "atomdb:3.1.3",
+  "dpi": 150,
+  "beta_initial_temperatures.png": {
+    "elements": [
+      "H",
+      "He",
+      "O"
+    ],
+    "v_shock_km_s": 1000.0,
+    "beta_min": 0.00042664708841516467,
+    "common_kT_keV_at_beta_1": 1.2498743140578348
+  },
+  "electron_energy_losses.png": {
+    "elements": [
+      "H",
+      "He",
+      "C",
+      "N",
+      "O",
+      "Ne",
+      "Mg",
+      "Si",
+      "S",
+      "Fe"
+    ],
+    "v_shock_km_s": 1000.0,
+    "t_span_s": [
+      0.0,
+      1000000000000000.0
+    ],
+    "radiative_run_stop_below_electron_temperature_keV": 0.1,
+    "final_electron_kT_keV": {
+      "none": 1.2012371637620367,
+      "ionization": 0.4780708208861181,
+      "ionization_and_radiation": 0.09999999999999999
+    }
+  },
+  "fe_k_interpolation.png": {
+    "element_Z": 26,
+    "band_keV": [
+      6.3,
+      7.0
+    ],
+    "ion_population": {
+      "kT_keV": 1.0,
+      "tau_cm3_s": 10000000000.0,
+      "init_pop": "ionizing",
+      "frozen": true
+    },
+    "grid_kT_keV": [
+      0.3430642783641815,
+      0.4318923354148865,
+      0.5437202453613281,
+      0.6845031976699829,
+      0.8617385029792786,
+      1.0848644971847534,
+      1.3657634258270264,
+      1.719394326210022,
+      2.1645891666412354
+    ],
+    "normalized_at_kT_keV": 1.0848644971847534,
+    "pyatomdb_version": "1.1.0"
+  }
+}

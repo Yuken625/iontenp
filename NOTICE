@@ -1,0 +1,13 @@
+iontenp NOTICE
+
+iontenp is distributed under the BSD 3-Clause License in LICENSE.
+
+AtomDB and pyatomdb are separately developed and licensed projects. AtomDB
+datasets and AtomDB-derived rate, ionization-potential, and cooling tables are
+not included in the iontenp source distribution or wheel. Users install
+pyatomdb/AtomDB separately and explicitly generate user-owned iontenp atomic
+data with `iontenp atomic-data prepare`.
+
+The solar-abundance values shipped as JSON are maintained as an XSPEC
+compatibility table. Each table's citation and whether its values were checked against the source
+are recorded in that JSON file.

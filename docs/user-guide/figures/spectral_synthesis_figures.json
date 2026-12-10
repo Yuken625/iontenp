@@ -1,0 +1,38 @@
+{
+  "script": "make_spectral_synthesis_figures.py",
+  "iontenp_version": "1.0.0",
+  "git_commit": "c7d2aaa701126b560b2d40bc3f0409170586990a",
+  "atomic_data": "atomdb:3.1.3",
+  "elements": [
+    "H",
+    "He",
+    "O"
+  ],
+  "v_shock_km_s": 1000.0,
+  "t_span_s": [
+    0.0,
+    500000000000000.0
+  ],
+  "spectrum_tau_cm3_s": 100000000000.0,
+  "spectra_tau_cm3_s": [
+    10000000000.0,
+    100000000000.0,
+    1000000000000.0
+  ],
+  "energy_edges_keV": "geomspace(0.1, 20.0, 2001)",
+  "thermal_broadening": {
+    "tau_cm3_s": 10000000000.0,
+    "energy_edges_keV": "linspace(0.645, 0.660, 151)",
+    "mapping": {
+      "O": 5.0
+    },
+    "sampled_O_kT_keV": 13.898005730591157
+  },
+  "dpi": 150,
+  "figures": [
+    "spectral_synthesis_ages.png",
+    "spectral_synthesis_components.png",
+    "spectral_synthesis_elements.png",
+    "spectral_synthesis_thermal_broadening.png"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "script": "make_stop_condition_figure.py",
+  "iontenp_version": "1.0.0",
+  "git_commit": "e74c614826366972cec92ce68caf906c676d4c69",
+  "atomic_data": "atomdb:3.1.3",
+  "elements": [
+    "H",
+    "He",
+    "O"
+  ],
+  "v_shock_km_s": 1000.0,
+  "t_span_s": [
+    0.0,
+    500000000000000.0
+  ],
+  "stop_below_electron_temperature_keV": 1.17,
+  "terminated_early": true,
+  "termination_reason": "electron_temperature_floor",
+  "stop_tau_cm3_s": 319708663244354.5,
+  "dpi": 150
+}

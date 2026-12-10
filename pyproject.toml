@@ -1,0 +1,96 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iontenp"
+version = "1.0.0"
+description = "NEI relaxation framework for shock-heated plasmas"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+authors = [{ name = "Yuken Ohshiro" }]
+license = "BSD-3-Clause"
+license-files = ["LICENSE", "NOTICE"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Astronomy",
+  "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+  "astropy>=6,<8",
+  "numpy>=1.26,<2",
+  "scipy>=1.12,<2",
+  "pyatomdb>=1.1,<1.2",
+]
+
+[project.scripts]
+iontenp = "iontenp.cli:main"
+
+[project.optional-dependencies]
+test = [
+  "matplotlib>=3.7",
+  "pytest>=7.0",
+  "pytest-cov>=6.0",
+]
+notebook = [
+  "ipykernel>=6.0",
+  "jupyterlab>=4.0",
+  "matplotlib>=3.7",
+  "nbconvert>=7.0",
+  "pandas>=2.0",
+]
+quality = [
+  "pre-commit>=4.0",
+  "ruff>=0.12",
+]
+docs = [
+  "myst-parser>=4",
+  "sphinx-book-theme>=1.1",
+  "sphinx>=8",
+  "sphinxcontrib-mermaid>=1",
+]
+release = [
+  "build>=1.0",
+  "check-wheel-contents>=0.6",
+  "twine>=6.0",
+  "wheel>=0.45",
+]
+dev = [
+  "build>=1.0",
+  "check-wheel-contents>=0.6",
+  "ipykernel>=6.0",
+  "jupyterlab>=4.0",
+  "matplotlib>=3.7",
+  "myst-parser>=4",
+  "nbconvert>=7.0",
+  "pandas>=2.0",
+  "pre-commit>=4.0",
+  "pytest-cov>=6.0",
+  "pytest>=7.0",
+  "ruff>=0.12",
+  "sphinx-book-theme>=1.1",
+  "sphinx>=8",
+  "sphinxcontrib-mermaid>=1",
+  "twine>=6.0",
+  "wheel>=0.45",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+extend-exclude = ["*.ipynb"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+iontenp = ["data/*.json"]

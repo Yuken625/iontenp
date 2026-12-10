@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use iontenp in research, please cite the paper below and the software release."
+title: "iontenp: NEI relaxation framework for shock-heated plasmas"
+type: software
+authors:
+  - family-names: "Ohshiro"
+    given-names: "Yuken"
+version: 1.0.0
+date-released: 2026-12-10
+license: BSD-3-Clause
+repository-code: "https://github.com/Yuken625/iontenp"
+abstract: >-
+  A research Python package for one-zone non-equilibrium ionization relaxation,
+  snapshot spectral synthesis, and XSPEC table-model generation for shock-heated
+  optically thin plasmas.
+preferred-citation:
+  type: article
+  title: "A Self-consistent Model of Shock-heated Plasma in Nonequilibrium States for Direct Parameter Constraints from X-Ray Observations"
+  authors:
+    - family-names: "Ohshiro"
+      given-names: "Yuken"
+    - family-names: "Suzuki"
+      given-names: "Shunsuke"
+    - family-names: "Okada"
+      given-names: "Yoshizumi"
+    - family-names: "Suzuki"
+      given-names: "Hiromasa"
+    - family-names: "Yamaguchi"
+      given-names: "Hiroya"
+  journal: "The Astrophysical Journal"
+  volume: 976
+  start: 180
+  year: 2024
+  doi: "10.3847/1538-4357/ad822d"

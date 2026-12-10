@@ -1,0 +1,13 @@
+{
+  "script": "make_minimal_evolution_figures.py",
+  "iontenp_version": "1.0.0",
+  "git_commit": "88a2004b73c17083a59fed769015f7f4964f85e0",
+  "atomic_data": "atomdb:3.1.3",
+  "dpi": 150,
+  "figures": [
+    "minimal_evolution_o_ion_fractions.png",
+    "minimal_evolution_temperature.png"
+  ],
+  "final_electron_kT_keV": 1.1544604014348734,
+  "max_electron_kT_keV": 1.191343940696843
+}
